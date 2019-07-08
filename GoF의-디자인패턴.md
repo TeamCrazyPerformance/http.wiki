@@ -1,4 +1,4 @@
-- [출석부]()
+- [출석부](https://github.com/TeamCrazyPerformance/http/wiki/%5BGoF-%EB%94%94%EC%9E%90%EC%9D%B8%ED%8C%A8%ED%84%B4%5D-%EC%B6%9C%EC%84%9D%EB%B6%80)
 - Chapter1 서론
 - Chapter2 사례연구: 문서 편집기 설계
 - [[Chapter3 생성패턴]]
