@@ -29,7 +29,7 @@ Ex) DBCP(DataBase Connection Pool), 쓰레드풀, 캐시, 대화상자, 사용�
 ### Double checked Locking이란?
 먼저 Singleton을 알아보자.
 1. 기본 싱글톤  
-클래스가 로딩될 때 싱글톤 객체가 생성된다. 그리고 클래스 로더에 의해 클래스가 최초 로딩될 때 객체가 생성되므로 Thread-safe 하다.
+클래스가 로딩될 때 싱글톤 객체가 생성된다. 그리고 클래스 로더에 의해 클래스가 최초 로딩될 때 객체가 생성되므로 Thread-safe 하다.  
 하지만 싱글톤객체 사용유무에 관계없이 클래스가 로딩되는 시점에 싱글톤 객체가 생성되어 메모리를 잡고 있어 비효율적이다.
 ```java
 public class EagerInitialization {
@@ -47,7 +47,7 @@ public class EagerInitialization {
 ```
 
 2. 늦은 초기화(Lazy initialize)  
-싱글톤 객체가 필요할 때 인스턴스를 얻을 수 있다. 사용시점까지 싱글톤 객체의 생성을 미루어 클래스의 인스턴스가 사용되기 전까지 메모리를 점유하지 않는다.
+싱글톤 객체가 필요할 때 인스턴스를 얻을 수 있다. 사용시점까지 싱글톤 객체의 생성을 미루어 클래스의 인스턴스가 사용되기 전까지 메모리를 점유하지 않는다.  
 하지만 multi-thread환경에서 인스턴스가 두번 생성될 여지가 있다.
 ```java
     public class SingleTon{
@@ -65,8 +65,8 @@ public class EagerInitialization {
     }
 ```
 
-3.스레드 안전한 늦은 초기화(Thread safe Lazy initialization)  
-Synchronized를 이용해 Multi-thread환경에서 thread-safe하게 한다.
+3. 스레드 안전한 늦은 초기화(Thread safe Lazy initialization)  
+Synchronized를 이용해 Multi-thread환경에서 thread-safe하게 한다.  
 하지만 프로그램에 전반적인 성능저하를 가져온다.
 ```java
     public class SingleTon{
@@ -84,8 +84,8 @@ Synchronized를 이용해 Multi-thread환경에서 thread-safe하게 한다.
     }
 ```
 
-4.Thread safe Lazy initialization + **Double checked Locking(DCL)**  
-Singleton을 구현할 때 멀티스레드 환경에서, 늦은 초기화(lazy initialize)를 하면서 인스턴스를 리턴 받을 때마다 Thread동기화 때문에 불필요하게 Lock을 잡는 부하를 없앨 수 있다. 성능 저하를 보완. 하지만 안전하지 않다는 의견이 있다.
+4. Thread safe Lazy initialization + **Double checked Locking(DCL)**  
+Singleton을 구현할 때 멀티스레드 환경에서, 늦은 초기화(lazy initialize)를 하면서 인스턴스를 리턴 받을 때마다 Thread동기화 때문에 불필요하게 Lock을 잡는 부하를 없앨 수 있다. 성능 저하를 보완.
 ```java
 public class SingleTon {
  
@@ -104,10 +104,10 @@ public class SingleTon {
 		}
 }
 ```
-하지만 멀티코어(멀티CPU) 환경에서, 하나의 CPU를 제외한 다른 CPU가 lock이 걸리게 될 수 있다.
+  하지만 멀티코어(멀티CPU) 환경에서, 하나의 CPU를 제외한 다른 CPU가 lock이 걸리게 될 수 있다.
 
 5. volatile 키워드 이용  
-클래스 인스턴스에 volatile키워드를 사용해 멀티 쓰레드의 가시성 문제를 해결한다.모든 객체에 대해 synchronized 키워드가 불리는 것을 막는다.
+클래스 인스턴스에 volatile키워드를 사용해 멀티 쓰레드의 가시성 문제를 해결한다. 모든 객체에 대해 synchronized 키워드가 불리는 것을 막는다.
 ```java
 public class SingleTon {
  
