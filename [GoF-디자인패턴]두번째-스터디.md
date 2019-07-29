@@ -64,7 +64,7 @@ public class SingleTon{
 ```
 
 3. 스레드 안전한 늦은 초기화(Thread safe Lazy initialization)  
-++Synchronized++를 이용해 Multi-thread환경에서 thread-safe하게 한다.  
+<u>Synchronized</u>를 이용해 Multi-thread환경에서 thread-safe하게 한다.  
 하지만 프로그램에 전반적인 성능저하를 가져온다.
 ```java
 public class SingleTon{
