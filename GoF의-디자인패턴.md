@@ -2,3 +2,4 @@
 - Chapter1 서론
 - Chapter2 사례연구: 문서 편집기 설계
 - [[Chapter3 생성패턴]]
+- [[Chapter4 구조패턴]]
