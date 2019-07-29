@@ -48,7 +48,7 @@ public class EagerInitialization {
 싱글톤 객체가 필요할 때 인스턴스를 얻을 수 있다. 사용시점까지 싱글톤 객체의 생성을 미루어 클래스의 인스턴스가 사용되기 전까지 메모리를 점유하지 않는다.  
 하지만 multi-thread환경에서 인스턴스가 두번 생성될 여지가 있다.
 ```java
-    public class SingleTon{
+public class SingleTon{
 
         private static SingleTon instance;
 
@@ -67,7 +67,7 @@ public class EagerInitialization {
 Synchronized를 이용해 Multi-thread환경에서 thread-safe하게 한다.  
 하지만 프로그램에 전반적인 성능저하를 가져온다.
 ```java
-    public class SingleTon{
+public class SingleTon{
 
         private static SingleTon instance;
 
