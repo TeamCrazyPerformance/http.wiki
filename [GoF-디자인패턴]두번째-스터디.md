@@ -105,6 +105,7 @@ public class SingleTon {
 }
 ```
 하지만 멀티코어(멀티CPU) 환경에서, 하나의 CPU를 제외한 다른 CPU가 lock이 걸리게 될 수 있다.
+
 5. volatile 키워드 이용
 클래스 인스턴스에 volatile키워드를 사용해 멀티 쓰레드의 가시성 문제를 해결한다.모든 객체에 대해 synchronized 키워드가 불리는 것을 막는다.
 ```java
