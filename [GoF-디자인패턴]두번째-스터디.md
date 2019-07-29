@@ -64,7 +64,7 @@ public class SingleTon{
 ```
 
 3. 스레드 안전한 늦은 초기화(Thread safe Lazy initialization)  
-Synchronized를 이용해 Multi-thread환경에서 thread-safe하게 한다.  
+++Synchronized++를 이용해 Multi-thread환경에서 thread-safe하게 한다.  
 하지만 프로그램에 전반적인 성능저하를 가져온다.
 ```java
 public class SingleTon{
@@ -83,7 +83,8 @@ public class SingleTon{
 ```
 
 4. Thread safe Lazy initialization + **Double checked Locking(DCL)**  
-Singleton을 구현할 때 멀티스레드 환경에서, 늦은 초기화(lazy initialize)를 하면서 인스턴스를 리턴 받을 때마다 Thread동기화 때문에 불필요하게 Lock을 잡는 부하를 없앨 수 있다. 성능 저하를 보완.
+Singleton을 구현할 때 멀티스레드 환경에서, 늦은 초기화(lazy initialize)를 하면서 인스턴스를 리턴 받을 때마다 Thread동기화 때문에 불필요하게 Lock을 잡는 부하를 없앨 수 있다. 성능 저하를 보완.  
+하지만 멀티코어(멀티CPU) 환경에서, 하나의 CPU를 제외한 다른 CPU가 lock이 걸리게 될 수 있다.
 ```java
 public class SingleTon {
  
@@ -102,7 +103,6 @@ public class SingleTon {
 	}
 }
 ```
-  하지만 멀티코어(멀티CPU) 환경에서, 하나의 CPU를 제외한 다른 CPU가 lock이 걸리게 될 수 있다.
 
 5. volatile 키워드 이용  
 클래스 인스턴스에 volatile키워드를 사용해 멀티 쓰레드의 가시성 문제를 해결한다. 모든 객체에 대해 synchronized 키워드가 불리는 것을 막는다.
