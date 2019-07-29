@@ -41,7 +41,7 @@ public class EagerInitialization {
         public static SingleTon getInstance() {
         	return instance;
         }
-    }
+}
 ```
 
 2. 늦은 초기화(Lazy initialize)  
@@ -60,7 +60,7 @@ public class SingleTon{
             }
             return instance;
         }
-    }
+}
 ```
 
 3. 스레드 안전한 늦은 초기화(Thread safe Lazy initialization)  
@@ -79,7 +79,7 @@ public class SingleTon{
             }
             return instance;
         }
-    }
+}
 ```
 
 4. Thread safe Lazy initialization + **Double checked Locking(DCL)**  
@@ -99,7 +99,7 @@ public class SingleTon {
                 }
             }
             return instance;
-		}
+	}
 }
 ```
   하지만 멀티코어(멀티CPU) 환경에서, 하나의 CPU를 제외한 다른 CPU가 lock이 걸리게 될 수 있다.
@@ -121,7 +121,7 @@ public class SingleTon {
                 }
             }
             return instance;
-		}
+	}
 }
 ```
 * volatile : Multi Thread 환경에서 동기화를 해주는 키워드. 하나의 Thread만 read & write하고 나머지 Thread가 read하는 상황에서 가장 최신의 값을 보장한다.
