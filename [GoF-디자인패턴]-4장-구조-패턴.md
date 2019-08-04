@@ -27,3 +27,57 @@ Tree는 말 그대로 자료구조니까.. 이 책에서 Tree를 보여준건 �
 ## Decorator
 -
 
+## Facade
+
+이 패턴에서 주의할 내용은 `서브시스템을 사용하기 쉽게 묶어서 쓴다`는 개념이지, 상속처럼 부모-자식간의 관계처럼 위-아래가 아니다.
+
+### p.256 3번째 문단 > 계층화의 의미
+> 서브시스템을 계층화시킬 때. 퍼사드 패턴을 사용하여 각 서브시스템의 계층에 대한 접근점을 제공합니다.
+
+여기서 `계층화`라는 단어는 이렇게 생각할 수 있다. 아래 그림은 **p.256에 있는 구조**다.
+
+![p.256의 구조](https://miro.medium.com/max/875/1*MArJMovC8DDm0NZNlWfmXw.png)
+
+Facade로 추상화 한 것들을 쭉 줄세우듯이 나열하면 계층처럼 보여서 `계층화`라는 표현을 쓴게 아닌가 싶다.
+
+### p.258 구현2 > Facade 내부를 굳이 노출을 해서 득을 보는 경우가 있을까? 실제로 어떤 예가 있을까?
+내부를 노출하고 그것을 가져다 쓸 수 있게 한다면 그만큼 결합도가 높아지는데 그게 과연 좋은 것일까? (잘 모르겠음..)
+
+### 실제 적용할 수 있는 예제 1
+JavaScript에는 여러 유틸성 라이브러리들이 많다. lodash, ramda, underscore, egjs 등.. 서로가 서로를 영감받고 영향받아서 그런지 제공하는 유틸이 많이 비슷하다. 하지만 `deepClone`이나 `foreach`와 같은 경우는 각 라이브러리마다, 혹은 상황에 따라 성능차이가 아주 많이 난다.
+
+이럴 때 아래와 같이 묶어서 추상화 시키고, 내부에서 어떤 함수를 쓸지 결정하게 하면 좋다. 여기서 나중에 egjs가 사라졌다고 가정해보자. 그러면 그 egjs를 쓰는 부분만 바꾸면 된다.
+
+```
+myfunctions {
+	deepClone: loadsh.deepClone
+	foreach: underscore.foreach
+	findfirst: 우리가 구현한 어떤 것
+	getAgent: egjs.getAgent
+}
+```
+
+### 실제 적용할 수 있는 예제 2
+책이나 위와 같은 사례들뿐만이 아니라, 시스템적 차원에서 쓰는 경우가 많다. Rolling, Blue/Green, Canary 등의 배포방식을 생각해보면 된다.
+
+### 기타
+Facade 패턴에서 `p.258의 구현2`를 고려했기 때문에 `p.258의 결과3`과 같은 결과가 나온듯하다. 
+
+## Flyweight
+
+이 패턴을 보고 [자료구조 Trie](https://www.geeksforgeeks.org/trie-insert-and-search/)가 생각났다는 의견이 있었다.
+
+대표적인 예는 아래와 같다.
+- [Java의 IntegerCache](https://github.com/TeamCrazyPerformance/http/issues/11#issuecomment-517765638)
+
+- [Java의 String](https://github.com/TeamCrazyPerformance/http/issues/11#issuecomment-517771045): 같은 value를 가지는 String 객체들은 같은 주소를 가리킨다. 같은 value를 가지는 String 객체들 이어도 다른 주소를 가지게 할 수 있다.
+
+## Proxy
+
+원격지 프록시, 가상 프록시, 보호용 프록시 등 다양한 종류의 Proxy가 있으며 여러 실 예제들을 찾아 볼 수 있다. 아래는 그 예제들이다.
+
+- [Vue.js에서 반응형이 적용되는 과정](https://github.com/genie-youn/TIL/blob/master/Vue/Vue_Reactive_Data.md#%EB%B0%98%EC%9D%91%ED%98%95%EC%9D%B4-%EC%A0%81%EC%9A%A9%EB%90%98%EB%8A%94-%EA%B3%BC%EC%A0%95)
+
+- [JavaScript의 Proxy객체](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Proxy)
+
+- JPA: lazy loading 할 때
