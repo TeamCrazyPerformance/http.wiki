@@ -1,5 +1,7 @@
 ## Adapter
--
+GoF 책에서 말하는 Adapter 패턴과 안드로이드에서 흔히쓰는 Adapter는 다르다. 
+
+[Are android adapters an example of Adapter Design pattern?](https://github.com/TeamCrazyPerformance/http/issues/9#issuecomment-511183081)
 
 ## Bridge
 
