@@ -1,3 +1,6 @@
+## Adapter
+-
+
 ## Bridge
 
 ### 구조 > Abstraction과 Implementor의 관계의 대해서
