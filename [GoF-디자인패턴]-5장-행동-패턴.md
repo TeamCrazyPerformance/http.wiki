@@ -1,1 +1,21 @@
-행동 패턴 11개
+## Chain of Responsibility
+
+## Command
+
+## Interpreter
+
+## Iterator
+
+## Mediator
+
+## Memento
+
+## Observer
+
+## State
+
+## Strategy
+
+## Template Method
+
+## Visitor
