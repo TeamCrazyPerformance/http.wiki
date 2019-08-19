@@ -12,6 +12,6 @@
 
 - Chapter2 사례연구: 문서 편집기 설계
 
-- [Chapter3 생성패턴](https://github.com/TeamCrazyPerformance/http/wiki/%5BGoF-%EB%94%94%EC%9E%90%EC%9D%B8%ED%8C%A8%ED%84%B4%5D-3%EC%9E%A5-%EC%83%9D%EC%84%B1%ED%8C%A8%ED%84%B4)
+- [Chapter3 생성패턴](https://github.com/TeamCrazyPerformance/http/wiki/%5BGoF-%EB%94%94%EC%9E%90%EC%9D%B8%ED%8C%A8%ED%84%B4%5D-3%EC%9E%A5-%EC%83%9D%EC%84%B1-%ED%8C%A8%ED%84%B4)
 
 - [Chapter4 구조패턴](https://github.com/TeamCrazyPerformance/http/wiki/%5BGoF-%EB%94%94%EC%9E%90%EC%9D%B8%ED%8C%A8%ED%84%B4%5D-4%EC%9E%A5-%EA%B5%AC%EC%A1%B0-%ED%8C%A8%ED%84%B4)
