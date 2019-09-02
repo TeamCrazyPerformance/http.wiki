@@ -295,7 +295,9 @@ numbers.type = Integer
 - 전략패턴은 진짜 많이 쓴다!
 
 ### 기타 2
-건우) https://stackoverflow.com/questions/42442013/whats-design-pattern-does-collections-sort-use
+건우)
+- https://stackoverflow.com/questions/42442013/whats-design-pattern-does-collections-sort-use
+- 다형성인지, Strategy 패턴인지에 대한 글
 
 ## Template Method
 
