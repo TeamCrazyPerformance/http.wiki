@@ -297,7 +297,8 @@ numbers.type = Integer
 ### 기타 2
 건우)
 - https://stackoverflow.com/questions/42442013/whats-design-pattern-does-collections-sort-use
-- 다형성인지, Strategy 패턴인지에 대한 글
+- `Collections.sort()`가 다형성인지, Strategy 패턴인지에 대한 글
+- 이런 저런 대화를 나눴지만 딱 이거라고 정리되진 않았다.
 
 ## Template Method
 
