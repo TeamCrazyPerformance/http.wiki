@@ -4,7 +4,7 @@
 
 ## GoF의 디자인패턴
 
-2019.07.07 - 진행중
+2019.07.07 - 2019.09.08
 
 - [출석부](https://github.com/TeamCrazyPerformance/http/wiki/%5BGoF-%EB%94%94%EC%9E%90%EC%9D%B8%ED%8C%A8%ED%84%B4%5D-%EC%B6%9C%EC%84%9D%EB%B6%80)
 
