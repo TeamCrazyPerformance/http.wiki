@@ -17,3 +17,6 @@
 - [Chapter4 구조패턴](https://github.com/TeamCrazyPerformance/http/wiki/%5BGoF-%EB%94%94%EC%9E%90%EC%9D%B8%ED%8C%A8%ED%84%B4%5D-4%EC%9E%A5-%EA%B5%AC%EC%A1%B0-%ED%8C%A8%ED%84%B4)
 
 - [Chapter5 행동패턴](https://github.com/TeamCrazyPerformance/http/wiki/%5BGoF-%EB%94%94%EC%9E%90%EC%9D%B8%ED%8C%A8%ED%84%B4%5D-5%EC%9E%A5-%ED%96%89%EB%8F%99-%ED%8C%A8%ED%84%B4)
+
+## 객체지향의 사실과 오해
+2019.10.06 - 
