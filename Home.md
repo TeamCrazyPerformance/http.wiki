@@ -26,4 +26,4 @@
 ## 오브젝트
 2019.12.15 - 
 
-- [출석부](https://github.com/TeamCrazyPerformance/http/wiki/%5B%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5%EC%9D%98-%EC%82%AC%EC%8B%A4%EA%B3%BC-%EC%98%A4%ED%95%B4%5D-%EC%B6%9C%EC%84%9D%EB%B6%80)
+- [출석부](https://github.com/TeamCrazyPerformance/http/wiki/%5B%EC%98%A4%EB%B8%8C%EC%A0%9D%ED%8A%B8%5D-%EC%B6%9C%EC%84%9D%EB%B6%80)
