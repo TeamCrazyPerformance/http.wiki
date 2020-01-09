@@ -27,3 +27,4 @@
 2019.12.15 - 
 
 - [출석부](https://github.com/TeamCrazyPerformance/http/wiki/%5B%EC%98%A4%EB%B8%8C%EC%A0%9D%ED%8A%B8%5D-%EC%B6%9C%EC%84%9D%EB%B6%80)
+- [Chapter1 객체,설계](https://github.com/TeamCrazyPerformance/http/wiki/%5B%EC%98%A4%EB%B8%8C%EC%A0%9D%ED%8A%B8%5D-1%EC%9E%A5-%EA%B0%9D%EC%B2%B4,%EC%84%A4%EA%B3%84)
